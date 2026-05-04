@@ -1,0 +1,5 @@
+# Dependencias
+AI_jobs_market_data
+
+# Variables de entorno y secretos
+.env
